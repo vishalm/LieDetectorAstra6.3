@@ -1,0 +1,43 @@
+# Local configuration and credentials
+.env
+.env.*
+.envrc
+*.env
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.credentials.json
+secrets/
+credentials.json
+
+# Dependencies, build outputs and local caches
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.log
+.DS_Store
+*.tsbuildinfo
+
+# Downloaded by npm run prepare
+/public/wasm/
+/public/speech/
+/public/face_landmarker.task
+
+# Recordings, saved analyses and editorial files
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+/uploads/
+/reports/
+/article/
+/astra-review.json
+/src/audio.json
+interview-scope*.json
